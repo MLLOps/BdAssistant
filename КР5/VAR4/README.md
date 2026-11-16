@@ -47,13 +47,4 @@
 
 Поэтому переход на агрегаты **не возвращает** проблему трёхзначной логики, характерную для `NOT IN`.
 
-## Структура репозитория
 
-```text
-.
-├── README.md
-├── task1.sql   # COUNT(DISTINCT) = (SELECT COUNT(*) ...)
-├── task2.sql   # COUNT(DISTINCT) >= 2
-├── task3.sql   # COUNT(CASE ...) = 0
-├── task4.sql   # COUNT(DISTINCT) > 1
-└── task5.sql   # > (SELECT MAX(...) ...)
